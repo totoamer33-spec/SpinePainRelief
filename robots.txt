@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://zippy-capybara-2e842d.netlify.app/sitemap.xml
